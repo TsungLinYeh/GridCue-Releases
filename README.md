@@ -71,21 +71,3 @@ GridCue 使用圓角、半透明面板，預設主題為午夜藍。操作按鈕
 | --- | --- | --- |
 | Divvy | 拖曳格線選區、調整列欄、細分格線、多螢幕、全域與面板內版面快捷鍵、邊距設定。[Windows 使用手冊](https://mizage.com/downloads/DivvyWinHelp.pdf) | 拖放即套用、調整列欄、喚起面板的全域快捷鍵，以及面板內的版面數字鍵。 |
 | MaxTo 3.1 | 每個顯示器的獨立格線、選區預設、面板內切換螢幕。3.1 加入依應用程式記住位置、召回視窗和命令列控制。[官方發行紀錄](https://maxto.net/releases) | 每個顯示器獨立設定、跨螢幕排列，以及可保存與重用的比例選區。 |
-
-## 從原始碼建置
-
-在 Windows PowerShell 或 PowerShell 中，於本資料夾執行以下指令。腳本使用 Windows 本機的 .NET Framework C# 編譯器和 WPF 組件，將執行檔與設定檔輸出到指定目錄。
-
-```powershell
-.\source\build.ps1 -Destination .\build
-```
-
-## 打包分享版
-
-更新 `source/Version.cs` 的四段式版本號後，在有發行金鑰的開發環境執行：
-
-```powershell
-.\source\package.ps1 -Notes '本版更新內容'
-```
-
-將 `release/portable/<版本>` 的 `GridCue-Portable.zip` 與已簽署的 `GridCue-update.txt` 附加到標籤為 `v<版本>` 的 GitHub Release，並設為最新版本。ZIP 包含主程式、執行環境設定與當下的 README.txt。
