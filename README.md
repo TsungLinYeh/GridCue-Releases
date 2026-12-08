@@ -4,12 +4,12 @@
 
 **[下載 Windows 攜帶版 GridCue-Portable.zip](https://github.com/TsungLinYeh/GridCue-Releases/releases/latest/download/GridCue-Portable.zip)**
 
-1. 將 ZIP 完整解壓到自己可寫入的固定資料夾，例如「文件」中的 GridCue，再執行 `GridCue.exe`。首次使用也無須匯入憑證。
+1. 將 ZIP 完整解壓到自己可寫入的固定資料夾，例如「文件」中的 GridCue，再執行 `GridCue.exe`。
 2. 先點選要排列的視窗，再按 **Win + Alt + Space** 叫出格線。
 3. 日後可在 **設定 → 檢查更新** 查看版本與更新內容。若希望收到提醒，開啟 **每天自動檢查更新** 並儲存。這個開關預設關閉；開啟後，GridCue 執行期間依本機日期每天最多自動檢查一次，同一天重啟也不會重查。手動檢查隨時可用。
 4. 找到新版時，按 **稍後** 可繼續使用目前版本。按 **更新並重新啟動** 才會下載、驗證並替換程式，然後回到通知區待命。若有尚未儲存的設定，請先選「稍後」。
 
-**舊版轉換**　舊 ZIP 使用者先結束 GridCue，再將新版 ZIP 解壓至原資料夾。MSIX 使用者請先結束舊版，再啟動解壓後的攜帶版。確認快捷鍵、常用版面、工作區與登入啟動設定後，即可從 Windows 的「已安裝的應用程式」解除安裝舊 MSIX。遇到兩份不同的設定時，攜帶版優先使用既有的攜帶版設定。
+**手動更新攜帶版**　先結束 GridCue，再將新版 ZIP 解壓至原資料夾，執行 `GridCue.exe`。
 
 ## 關於 GridCue
 
