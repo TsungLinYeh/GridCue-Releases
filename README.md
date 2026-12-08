@@ -88,4 +88,4 @@ GridCue 使用圓角、半透明面板，預設主題為午夜藍。操作按鈕
 .\source\package.ps1 -Notes '本版更新內容'
 ```
 
-將 `release/portable/<版本>` 的 `GridCue-Portable.zip` 與已簽署的 `GridCue-update.txt` 附加到標籤為 `v<版本>` 的 GitHub Release，並設為最新版本。ZIP 包含主程式、執行環境設定與當下的 README.txt。為了讓既有 MSIX 安裝仍可查詢其最後版本，最新 Release 也附上 1.0.0.2 的相容性描述檔。
+將 `release/portable/<版本>` 的 `GridCue-Portable.zip` 與已簽署的 `GridCue-update.txt` 附加到標籤為 `v<版本>` 的 GitHub Release，並設為最新版本。ZIP 包含主程式、執行環境設定與當下的 README.txt。
