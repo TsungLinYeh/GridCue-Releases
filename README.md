@@ -2,13 +2,13 @@
 
 ## 安裝與更新
 
-**[下載 Windows x64 單檔安裝程式 GridCue-Setup.exe](https://github.com/TsungLinYeh/GridCue-Releases/releases/latest/download/GridCue-Setup.exe)**
+**[下載 Windows 攜帶版 GridCue-Portable.zip](https://github.com/TsungLinYeh/GridCue-Releases/releases/latest/download/GridCue-Portable.zip)**
 
-1. 連上網路並開啟下載的安裝程式。首次安裝時，Windows 可能會要求系統管理員核准 Windows PowerShell 將 GridCue 的發行憑證加入這台電腦。
-2. 出現「安裝完成」後，在 Windows 開始功能表開啟 **GridCue**。先點選要排列的視窗，再按 **Win + Alt + Space** 叫出格線。
-3. 日後啟動 GridCue 時，Windows 每隔至少 24 小時檢查一次更新，有新版時會提示。也可以隨時開啟 [手動檢查更新](https://github.com/TsungLinYeh/GridCue-Releases/releases/latest/download/GridCue.appinstaller)。
+1. 將 ZIP 完整解壓到自己可寫入的固定資料夾，例如「文件」中的 GridCue，再執行 `GridCue.exe`。首次使用也無須匯入憑證。
+2. 先點選要排列的視窗，再按 **Win + Alt + Space** 叫出格線。
+3. 日後在 **設定 → 檢查更新** 查看版本與更新內容。先儲存想保留的設定，再按 **更新並重新啟動**。GridCue 會驗證下載檔、在原資料夾替換程式，然後回到通知區待命。檢查與下載都由你點按才開始。
 
-若使用 ZIP 攜帶版，請先從通知區結束 GridCue，再將新版 ZIP 解壓至原資料夾並取代同名檔案。
+**舊版轉換**　舊 ZIP 使用者先結束 GridCue，再將新版 ZIP 解壓至原資料夾。MSIX 使用者請先結束舊版，再啟動解壓後的攜帶版。確認快捷鍵、常用版面、工作區與登入啟動設定後，即可從 Windows 的「已安裝的應用程式」解除安裝舊 MSIX。遇到兩份不同的設定時，攜帶版優先使用既有的攜帶版設定。
 
 ## 關於 GridCue
 
@@ -81,10 +81,10 @@ GridCue 使用圓角、半透明面板，預設主題為午夜藍。操作按鈕
 
 ## 打包分享版
 
-開發專案根目錄的 `README.txt` 隨 ZIP 攜帶版提供，更新教學位於檔案最上方。從開發專案根目錄執行以下指令，即可重新建置程式並將當下的 README.txt、GridCue.exe 與 GridCue.exe.config 打包至 release 資料夾。
+更新 `source/Version.cs` 的四段式版本號後，在有發行金鑰的開發環境執行：
 
 ```powershell
-.\source\package.ps1
+.\source\package.ps1 -Notes '本版更新內容'
 ```
 
-發行安裝版時，執行 `source\package-msix.ps1` 並傳入四段式版本號與簽署憑證指紋。腳本會一併產生 `GridCue-Setup.exe`、版本化 MSIX、公開憑證與 `GridCue.appinstaller`。將這四個檔案附加到對應版本的 GitHub Release，並將該版設為最新版本，首頁的下載與更新連結即可沿用。
+將 `release/portable/<版本>` 的 `GridCue-Portable.zip` 與已簽署的 `GridCue-update.txt` 附加到標籤為 `v<版本>` 的 GitHub Release，並設為最新版本。ZIP 包含主程式、執行環境設定與當下的 README.txt。為了讓既有 MSIX 安裝仍可查詢其最後版本，最新 Release 也附上 1.0.0.2 的相容性描述檔。
